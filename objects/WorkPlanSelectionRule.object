@@ -177,16 +177,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_WorkPlanSelectionRules</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Work Plan Selection Rules</label>
-    </listViews>
-    <listViews>
-        <fullName>My_WorkPlanSelectionRules</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Work Plan Selection Rules</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>WorkPlanTemplate</customTabListAdditionalFields>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>

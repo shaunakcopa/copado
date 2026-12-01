@@ -59,20 +59,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_Surveys</fullName>
-        <columns>Name</columns>
-        <columns>LastModifiedDate</columns>
-        <columns>LastModifiedBy</columns>
-        <columns>TotalVersionsCount</columns>
-        <filterScope>Everything</filterScope>
-        <label>All Surveys</label>
-    </listViews>
-    <listViews>
-        <fullName>My_Surveys</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Surveys</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

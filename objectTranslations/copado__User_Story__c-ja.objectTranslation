@@ -997,6 +997,10 @@
         <name>copado__Promote_User_Story_Apex_validation</name>
     </validationRules>
     <validationRules>
+        <errorMessage><!-- “Run Relevant Tests” is not supported for Metadata Format Pipelines. Please select a different test level. --></errorMessage>
+        <name>copado__Test_Level_Validation_for_MFP</name>
+    </validationRules>
+    <validationRules>
         <errorMessage><!-- Test scratch orgs cannot be used for developments --></errorMessage>
         <name>copado__Test_scratch_orgs_cannot_be_used_for_dev</name>
     </validationRules>

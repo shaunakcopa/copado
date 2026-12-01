@@ -134,11 +134,20 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>ApprovalStatus</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>End</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>IsAbsenceTravelFromHomeBase</fullName>
+        <inlineHelpText>Determines whether the resource&apos;s travel to their absence starts from their home base. The default is false.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>

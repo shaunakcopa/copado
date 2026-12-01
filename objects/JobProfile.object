@@ -142,16 +142,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_JobProfiles</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Job Profiles</label>
-    </listViews>
-    <listViews>
-        <fullName>My_JobProfiles</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Job Profiles</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

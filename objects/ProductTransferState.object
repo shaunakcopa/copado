@@ -147,15 +147,5 @@
         <fullName>TransferState</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_ProductTransferStates</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Transfer States</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductTransferStates</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Transfer States</label>
-    </listViews>
     <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

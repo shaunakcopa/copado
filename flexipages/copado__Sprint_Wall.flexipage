@@ -4,6 +4,16 @@
         <itemInstances>
             <componentInstance>
                 <componentInstanceProperties>
+                    <name>communicationId</name>
+                    <value>{!$Label.copado__SprintWallAlertCommunicationId}</value>
+                </componentInstanceProperties>
+                <componentName>copado:copadoAlertPlaceHolder</componentName>
+                <identifier>c_copadoAlertPlaceHolder</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
                     <name>actionNames</name>
                     <valueList>
                         <valueListItems>
@@ -279,12 +289,8 @@
     <flexiPageRegions>
         <itemInstances>
             <componentInstance>
-                <componentInstanceProperties>
-                    <name>communicationId</name>
-                    <value>{!$Label.copado__SprintWallAlertCommunicationId}</value>
-                </componentInstanceProperties>
-                <componentName>copado:copadoAlertPlaceHolder</componentName>
-                <identifier>c_copadoAlertPlaceHolder1</identifier>
+                <componentName>copado:recordDetailCICDRedirect</componentName>
+                <identifier>c_recordDetailCICDRedirect</identifier>
             </componentInstance>
         </itemInstances>
         <itemInstances>
@@ -311,6 +317,10 @@
         </itemInstances>
         <itemInstances>
             <componentInstance>
+                <componentInstanceProperties>
+                    <name>label</name>
+                    <value>Tabs</value>
+                </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>tabs</name>
                     <value>Facet-0eb374d1-09e3-4f46-99ae-e4c0441fe0fb</value>

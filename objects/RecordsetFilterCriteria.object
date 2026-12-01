@@ -149,16 +149,6 @@
         <fullName>SourceObject</fullName>
         <inlineHelpText>The filter criteria is added to records in the source object.</inlineHelpText>
     </fields>
-    <listViews>
-        <fullName>All_RecordsetFilterCriteria</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Recordset Filter Criteria</label>
-    </listViews>
-    <listViews>
-        <fullName>My_RecordsetFilterCriteria</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Recordset Filter Criteria</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>IsActive</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

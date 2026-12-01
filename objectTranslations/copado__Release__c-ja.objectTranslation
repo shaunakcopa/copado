@@ -9,6 +9,17 @@
         <name>copado__Copado_Header_Fields</name>
     </fieldSets>
     <fields>
+        <help>「アーティファクトを作成」をクリックした際に生成されるユーザーストーリーが自動的に入力されます。ボタンをクリックした時点でここにすでにユーザーストーリーがリンクされている場合、Copado はリリースブランチに合わせて、その機能ブランチとメタデータを自動的に再作成します。</help>
+        <label><!-- Artifact User Story --></label>
+        <name>copado__Artifact_User_Story__c</name>
+        <relationshipLabel><!-- Releases --></relationshipLabel>
+    </fields>
+    <fields>
+        <help>このリリースブランチが作成された親ブランチを指定します。Copado はこの情報を用いて差分（diff）を計算し、どのコンポーネントが変更されたかを正確に特定することで、検証、デプロイメント、およびアーティファクト・ユーザーストーリーが正確に作成されるようにします。</help>
+        <label><!-- Base Branch Origin --></label>
+        <name>copado__Base_Branch_Origin__c</name>
+    </fields>
+    <fields>
         <help>すべてのユーザーストーリーのブランチは、デプロイメントフローのメインブランチから作成されます。リリースベースブランチが指定されている場合、そのリリースにリンクされているユーザーストーリーのすべてのブランチは、指定されたベースブランチから作成されます。</help>
         <label><!-- Base Branch --></label>
         <name>copado__Base_Branch__c</name>
@@ -21,6 +32,12 @@
     <fields>
         <label><!-- Description --></label>
         <name>copado__Description__c</name>
+    </fields>
+    <fields>
+        <help>リリースブランチの内容が検証またはデプロイメントされる、ターゲットとなる統合環境です。これはアーティファクト・ユーザーストーリーの出発点となり、作成時に自動的に割り当てられます。</help>
+        <label><!-- Environment --></label>
+        <name>copado__Environment__c</name>
+        <relationshipLabel><!-- Releases --></relationshipLabel>
     </fields>
     <fields>
         <help>親リリースを定義するための情報フィールド</help>

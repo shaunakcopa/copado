@@ -63,7 +63,7 @@
 *-->
 <apex:page id="WorkManager" lightningStylesheets="true" controller="copado.WorkManager" sideBar="false" cache="false">
     <apex:slds />
-    <apex:includeScript value="{!$Resource.copado__handleBar_v4_0_11}"/>
+    <apex:includeScript value="{!$Resource.copado__handleBar_v4_7_9}"/>
     <apex:includeScript value="{!$Resource.copado__sortablejs}"/>
     <c:IncludeStaticsResourceComponent addJquery="true" addUIjs="true"/>
     <c:IncludeConnectionJsComponent />

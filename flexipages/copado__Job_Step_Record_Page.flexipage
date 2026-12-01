@@ -7,6 +7,9 @@
                     <name>actionNames</name>
                     <valueList>
                         <valueListItems>
+                            <value>copado__JobStep__c.copado__Get_Copado_Help</value>
+                        </valueListItems>
+                        <valueListItems>
                             <value>copado__JobStep__c.copado__Complete_Manual_Task</value>
                             <visibilityRule>
                                 <booleanFilter>1 AND 2 AND 3</booleanFilter>

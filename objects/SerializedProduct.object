@@ -161,11 +161,6 @@
         <fullName>Status</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_SerializedProducts</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Serialized Products</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>SerialNumber</customTabListAdditionalFields>
         <customTabListAdditionalFields>Product2</customTabListAdditionalFields>

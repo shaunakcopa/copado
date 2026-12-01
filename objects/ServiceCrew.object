@@ -142,16 +142,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_ServiceCrews</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Service Crews</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ServiceCrews</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Service Crews</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>CrewSize</customTabListAdditionalFields>
         <lookupDialogsAdditionalFields>CrewSize</lookupDialogsAdditionalFields>

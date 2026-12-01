@@ -43,6 +43,20 @@
         <type>Default</type>
     </actionOverrides>
     <actionOverrides>
+        <actionName>GenerateInvoiceDocument</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>GenerateInvoiceDocument</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>GenerateInvoiceDocument</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
         <actionName>List</actionName>
         <type>Default</type>
     </actionOverrides>
@@ -233,20 +247,6 @@
         <fullName>WriteOffTotalTaxAmount</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>mine</fullName>
-        <columns>Name</columns>
-        <columns>BillingAccount</columns>
-        <columns>Status</columns>
-        <columns>TotalAmount</columns>
-        <columns>TotalChargeAmount</columns>
-        <columns>TotalAdjustmentAmount</columns>
-        <columns>TotalTaxAmount</columns>
-        <columns>InvoiceDate</columns>
-        <columns>DueDate</columns>
-        <filterScope>Mine</filterScope>
-        <label>My Invoices</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

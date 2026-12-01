@@ -73,16 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_WorkCapacityUsages</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Work Capacity Usages</label>
-    </listViews>
-    <listViews>
-        <fullName>My_WorkCapacityUsages</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Work Capacity Usages</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ServiceTerritory</customTabListAdditionalFields>
         <customTabListAdditionalFields>IsSvcTerrOnlyLimit</customTabListAdditionalFields>

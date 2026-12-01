@@ -143,15 +143,5 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_ProductConsumedStates</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Consumed States</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductConsumedStates</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Consumed States</label>
-    </listViews>
     <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

@@ -159,16 +159,6 @@
     <fields>
         <fullName>TotalDurationInHours</fullName>
     </fields>
-    <listViews>
-        <fullName>All_TimeSheets</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Time Sheets</label>
-    </listViews>
-    <listViews>
-        <fullName>My_TimeSheets</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Time Sheets</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

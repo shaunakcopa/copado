@@ -110,15 +110,5 @@
         <fullName>UpdatedShiftsStatus</fullName>
         <type>Picklist</type>
     </fields>
-    <listViews>
-        <fullName>All_ShiftSchedulingOperations</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Shift Scheduling Operations</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ShiftSchedulingOperations</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Shift Scheduling Operations</label>
-    </listViews>
     <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

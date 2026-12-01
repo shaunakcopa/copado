@@ -15,6 +15,9 @@ global class GlobalAPI {
     global copado.GlobalAPI.UserLicense copadoLicensesByUser(Id userId) {
         return null;
     }
+    global static Integer createPromotionPullRequest(copado.GlobalAPI.PromotionPullRequestRequest request) {
+        return null;
+    }
     global String createUserAPIKey() {
         return null;
     }
@@ -196,6 +199,16 @@ global class LicenseOperationResult {
 
     }
     global LicenseOperationResult(Boolean isSuccessParam, Boolean isCreatedParam, Boolean isUpdatedParam, String errorStringParam) {
+
+    }
+}
+global class PromotionPullRequestRequest {
+    global String description;
+    global Id repoId;
+    global String sourceBranch;
+    global String targetBranch;
+    global String title;
+    global PromotionPullRequestRequest() {
 
     }
 }

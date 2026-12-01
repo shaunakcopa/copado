@@ -186,16 +186,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_AttributeDefinitions</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Attribute Definitions</label>
-    </listViews>
-    <listViews>
-        <fullName>My_AttributeDefinitions</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Attribute Definitions</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DataType</customTabListAdditionalFields>
         <customTabListAdditionalFields>IsActive</customTabListAdditionalFields>

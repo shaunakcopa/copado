@@ -158,16 +158,6 @@
         <fullName>StatusCategory</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_ProductServiceCampaignItems</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Service Campaign Items</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductServiceCampaignItems</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Service Campaign Items</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ProductServiceCampaign</customTabListAdditionalFields>
         <customTabListAdditionalFields>Product2</customTabListAdditionalFields>

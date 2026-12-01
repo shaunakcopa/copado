@@ -175,16 +175,6 @@
         <fullName>StatusCategory</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_DynamicDataCaptures</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Form</label>
-    </listViews>
-    <listViews>
-        <fullName>My_DynamicDataCaptures</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Form</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>StatusCategory</customTabListAdditionalFields>
         <customTabListAdditionalFields>ExecutionOrder</customTabListAdditionalFields>

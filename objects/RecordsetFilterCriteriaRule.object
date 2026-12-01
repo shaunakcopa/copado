@@ -172,16 +172,6 @@
     <fields>
         <fullName>Value</fullName>
     </fields>
-    <listViews>
-        <fullName>All_RecordsetFilterCriteriaRules</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Recordset Filter Criteria Rules</label>
-    </listViews>
-    <listViews>
-        <fullName>My_RecordsetFilterCriteriaRules</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Recordset Filter Criteria Rules</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>RecordsetFilterCriteria</customTabListAdditionalFields>
         <customTabListAdditionalFields>Operator</customTabListAdditionalFields>

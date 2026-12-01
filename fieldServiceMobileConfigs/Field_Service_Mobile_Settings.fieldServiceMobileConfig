@@ -25,6 +25,8 @@
     <isAscTimeLimitEnabled>false</isAscTimeLimitEnabled>
     <isAssignmentNotification>true</isAssignmentNotification>
     <isDispatchNotification>false</isDispatchNotification>
+    <isFeedDisabled>false</isFeedDisabled>
+    <isFeedPrimingDisabled>false</isFeedPrimingDisabled>
     <isLimitedLocTrackingEnabled>false</isLimitedLocTrackingEnabled>
     <isOptimizedImageUploadEnabled>false</isOptimizedImageUploadEnabled>
     <isScheduleViewResourceAbsences>false</isScheduleViewResourceAbsences>

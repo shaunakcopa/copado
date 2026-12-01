@@ -151,6 +151,11 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>ExpertRoomId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>HelpNeeded</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -161,6 +166,11 @@
     <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>Outcome</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Picklist</type>
     </fields>
     <fields>
         <fullName>OwnerId</fullName>
@@ -181,11 +191,6 @@
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
-    <listViews>
-        <fullName>My_Swarms</fullName>
-        <filterScope>Mine</filterScope>
-        <label>MySwarms</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>RelatedRecord</customTabListAdditionalFields>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>

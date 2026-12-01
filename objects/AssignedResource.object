@@ -151,6 +151,11 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>IsTravelFromHomeBase</fullName>
+        <inlineHelpText>Determines whether the resource&apos;s travel to the service appointment starts from their home base. The default is false.</inlineHelpText>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Role</fullName>
         <trackHistory>false</trackHistory>
         <type>Picklist</type>

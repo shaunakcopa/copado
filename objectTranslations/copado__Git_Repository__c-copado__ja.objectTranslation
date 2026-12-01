@@ -27,6 +27,10 @@
         <name>copado__Commit_Base_URL__c</name>
     </fields>
     <fields>
+        <label>GitHub Enterprise のホスト名</label>
+        <name>copado__Enterprise_Hostname__c</name>
+    </fields>
+    <fields>
         <help><!-- Copado generates specific links to the Git Repository, its branches and commits based on the selected Git Provider. --></help>
         <label>Gitプロバイダー</label>
         <name>copado__Git_Provider__c</name>

@@ -57,7 +57,7 @@
         <name>copado__Merged__c</name>
     </fields>
     <fields>
-        <label><!-- Promotion --></label>
+        <label>プロモーション</label>
         <name>copado__Promotion__c</name>
         <relationshipLabel>プルリクエスト</relationshipLabel>
     </fields>

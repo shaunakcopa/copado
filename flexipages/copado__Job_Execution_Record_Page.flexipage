@@ -7,6 +7,9 @@
                     <name>actionNames</name>
                     <valueList>
                         <valueListItems>
+                            <value>copado__JobExecution__c.copado__Get_Copado_Help</value>
+                        </valueListItems>
+                        <valueListItems>
                             <value>copado__JobExecution__c.copado__Execute_Outstanding</value>
                             <visibilityRule>
                                 <booleanFilter>1 OR 2</booleanFilter>

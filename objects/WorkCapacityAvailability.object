@@ -73,16 +73,6 @@
     <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
-    <listViews>
-        <fullName>All_WorkCapacityAvailabilities</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Work Capacity Availabilities</label>
-    </listViews>
-    <listViews>
-        <fullName>My_WorkCapacityAvailabilities</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Work Capacity Availabilities</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ServiceTerritory</customTabListAdditionalFields>
         <customTabListAdditionalFields>TimePeriod</customTabListAdditionalFields>

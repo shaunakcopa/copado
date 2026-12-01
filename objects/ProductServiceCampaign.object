@@ -179,16 +179,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_ProductServiceCampaigns</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Service Campaigns</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductServiceCampaigns</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Service Campaigns</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Product2</customTabListAdditionalFields>
         <customTabListAdditionalFields>Type</customTabListAdditionalFields>

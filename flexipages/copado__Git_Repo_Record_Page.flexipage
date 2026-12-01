@@ -318,6 +318,12 @@
                 <identifier>c_copadoHelper</identifier>
             </componentInstance>
         </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentName>copado:recordDetailCICDRedirect</componentName>
+                <identifier>c_recordDetailCICDRedirect</identifier>
+            </componentInstance>
+        </itemInstances>
         <name>sidebar</name>
         <type>Region</type>
     </flexiPageRegions>

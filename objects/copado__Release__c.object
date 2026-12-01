@@ -248,6 +248,31 @@
         <label>Copado Header Fields</label>
     </fieldSets>
     <fields>
+        <fullName>copado__Artifact_User_Story__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <inlineHelpText>Automatically populated with the User Story generated when you click &apos;Create Artifact&apos;. If a User Story is already linked here when the button is clicked, Copado will automatically recreate its feature branch and metadata to match the release branch.</inlineHelpText>
+        <label>Artifact User Story</label>
+        <referenceTo>copado__User_Story__c</referenceTo>
+        <relationshipLabel>Releases</relationshipLabel>
+        <relationshipName>Releases</relationshipName>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>copado__Base_Branch_Origin__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <inlineHelpText>Specify the parent branch from which this release branch was created. Copado uses this to calculate diffs, identifying exactly which components were modified so that validations, deployments, and artifact user stories are created accurately.</inlineHelpText>
+        <label>Base Branch Origin</label>
+        <length>180</length>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
         <fullName>copado__Base_Branch__c</fullName>
         <deprecated>false</deprecated>
         <description>All user story feature branches are created out of the main branch of the Deployment Flow. If a Release base branch is specified, all feature branches of user stories linked to the Release will be created out of the base branch.</description>
@@ -277,6 +302,19 @@
         <trackTrending>false</trackTrending>
         <type>LongTextArea</type>
         <visibleLines>3</visibleLines>
+    </fields>
+    <fields>
+        <fullName>copado__Environment__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <deprecated>false</deprecated>
+        <inlineHelpText>The target integration environment where the release branch content is validated or deployed. It serves as the starting point for the Artifact User Story and is automatically assigned to it upon creation.</inlineHelpText>
+        <label>Environment</label>
+        <referenceTo>copado__Environment__c</referenceTo>
+        <relationshipLabel>Releases</relationshipLabel>
+        <relationshipName>Releases</relationshipName>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>copado__Parent_Release__c</fullName>
@@ -371,7 +409,6 @@
         <trackTrending>false</trackTrending>
         <type>Picklist</type>
         <valueSet>
-            <restricted>true</restricted>
             <valueSetDefinition>
                 <sorted>false</sorted>
                 <value>

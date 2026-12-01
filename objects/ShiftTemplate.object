@@ -173,16 +173,6 @@
     <fields>
         <fullName>TimeSlotType</fullName>
     </fields>
-    <listViews>
-        <fullName>All_ShiftTemplates</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Shift Templates</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ShiftTemplates</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Shift Templates</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>JobProfile</customTabListAdditionalFields>
         <customTabListAdditionalFields>StartTime</customTabListAdditionalFields>

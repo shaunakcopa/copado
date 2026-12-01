@@ -150,16 +150,6 @@
         <fullName>PatternLength</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_ShiftPatterns</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Shift Patterns</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ShiftPatterns</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Shift Patterns</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
         <customTabListAdditionalFields>PatternLength</customTabListAdditionalFields>

@@ -233,16 +233,6 @@
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
     </fields>
-    <listViews>
-        <fullName>All_ProductTransfers</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Transfers</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductTransfers</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Transfers</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

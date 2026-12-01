@@ -141,16 +141,6 @@
         <fullName>TotalExpenseAmount</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_ExpenseReports</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Expense Reports</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ExpenseReports</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Expense Reports</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>Title</customTabListAdditionalFields>
         <customTabListAdditionalFields>TotalExpenseAmount</customTabListAdditionalFields>

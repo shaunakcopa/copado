@@ -320,6 +320,17 @@
         <unique>false</unique>
     </fields>
     <fields>
+        <fullName>copado__Enterprise_Hostname__c</fullName>
+        <deprecated>false</deprecated>
+        <externalId>false</externalId>
+        <label>GitHub Enterprise Hostname</label>
+        <length>255</length>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
         <fullName>copado__Git_Provider__c</fullName>
         <deprecated>false</deprecated>
         <description>Copado generates specific links to the Git Repository, its branches and commits based on the selected Git Provider.</description>

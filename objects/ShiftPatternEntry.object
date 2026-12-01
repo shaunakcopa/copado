@@ -134,6 +134,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>Occurrence</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>ShiftPatternId</fullName>
         <trackHistory>false</trackHistory>
         <type>MasterDetail</type>
@@ -143,11 +147,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_ShiftPatternEntries</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Shift Pattern Entries</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>DayOrder</customTabListAdditionalFields>
         <customTabListAdditionalFields>ShiftPattern</customTabListAdditionalFields>

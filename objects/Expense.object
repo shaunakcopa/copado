@@ -191,16 +191,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_Expenses</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Expenses</label>
-    </listViews>
-    <listViews>
-        <fullName>My_Expenses</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Expenses</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>ExpenseType</customTabListAdditionalFields>
         <customTabListAdditionalFields>Amount</customTabListAdditionalFields>

@@ -205,16 +205,6 @@
         <fullName>TrackingUrl</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_Shipments</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Shipments</label>
-    </listViews>
-    <listViews>
-        <fullName>My_Shipments</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Shipments</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

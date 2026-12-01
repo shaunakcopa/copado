@@ -217,16 +217,6 @@
         <fullName>WarrantyUnitOfTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>
-    <listViews>
-        <fullName>All_WarrantyTerms</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Warranty Terms</label>
-    </listViews>
-    <listViews>
-        <fullName>My_WarrantyTerms</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Warranty Terms</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>IsActive</customTabListAdditionalFields>
         <customTabListAdditionalFields>WarrantyDuration</customTabListAdditionalFields>

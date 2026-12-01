@@ -190,16 +190,6 @@
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
     </fields>
-    <listViews>
-        <fullName>All_ProductRequests</fullName>
-        <filterScope>Everything</filterScope>
-        <label>All Product Requests</label>
-    </listViews>
-    <listViews>
-        <fullName>My_ProductRequests</fullName>
-        <filterScope>Mine</filterScope>
-        <label>My Product Requests</label>
-    </listViews>
     <searchLayouts>
         <customTabListAdditionalFields>LastModifiedDate</customTabListAdditionalFields>
         <customTabListAdditionalFields>LastModifiedBy</customTabListAdditionalFields>

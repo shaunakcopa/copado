@@ -3274,6 +3274,11 @@
             <isRequired>false</isRequired>
         </availableFields>
         <availableFields>
+            <field>copado__Release__c</field>
+            <isFieldManaged>false</isFieldManaged>
+            <isRequired>false</isRequired>
+        </availableFields>
+        <availableFields>
             <field>copado__Sprint__c</field>
             <isFieldManaged>false</isFieldManaged>
             <isRequired>false</isRequired>
@@ -3330,6 +3335,11 @@
         </availableFields>
         <availableFields>
             <field>copado__Triggers_Without_Coverage__c</field>
+            <isFieldManaged>false</isFieldManaged>
+            <isRequired>false</isRequired>
+        </availableFields>
+        <availableFields>
+            <field>copado__US_Feature__c</field>
             <isFieldManaged>false</isFieldManaged>
             <isRequired>false</isRequired>
         </availableFields>
@@ -10467,6 +10477,27 @@ copado__Environment__c != copado__Org_Credential__r.copado__Environment__c</erro
   )
 )</errorConditionFormula>
         <errorMessage>This User Story does not meet the required Apex coverage threshold to be promoted.</errorMessage>
+    </validationRules>
+    <validationRules>
+        <fullName>copado__Test_Level_Validation_for_MFP</fullName>
+        <active>true</active>
+        <description>Prevent users from saving a User Story with &quot;Run Relevant Tests&quot; selected in the Promotion Test Level field when the User Story belongs to a Metadata Format Pipeline</description>
+        <errorConditionFormula>AND(
+  ISPICKVAL(copado__Promotion_Test_Level__c, &apos;RunRelevantTests&apos;),
+  OR(
+    AND(
+      NOT(ISBLANK(copado__Project__c)),
+      ISPICKVAL(copado__Project__r.copado__Deployment_Flow__r.copado__Platform__c, &apos;Salesforce&apos;)
+    ),
+    AND(
+      ISBLANK(copado__Project__c),
+      NOT(ISBLANK(copado__Release__c)),
+      ISPICKVAL(copado__Release__r.copado__Project__r.copado__Deployment_Flow__r.copado__Platform__c, &apos;Salesforce&apos;)
+    )
+  )
+)</errorConditionFormula>
+        <errorDisplayField>copado__Promotion_Test_Level__c</errorDisplayField>
+        <errorMessage>“Run Relevant Tests” is not supported for Metadata Format Pipelines. Please select a different test level.</errorMessage>
     </validationRules>
     <validationRules>
         <fullName>copado__Test_scratch_orgs_cannot_be_used_for_dev</fullName>
